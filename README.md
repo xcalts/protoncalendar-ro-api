@@ -44,8 +44,6 @@ docker run -d -p 8080:80 \
 | `DEBUG`               | no       | `true` enables debug logging. Default: `false`.                                         |
 | `UVICORN_PORT`        | no       | Port to listen on inside the container. Default: `80`.                                  |
 
-> **The share link is a secret.** It contains the key that decrypts your calendar, so anyone who has it can read your events. The API never writes it to its logs (not even with `DEBUG=true`) and only ever sends it to `calendar.proton.me`. It is still visible through `docker inspect` and in your shell history if you type it on the command line, so prefer `--env-file` with a file only you can read. If the link leaks, delete it in Proton Calendar and create a new one.
-
 ## Usage
 
 Get the events of a day (`DD-Mon-YYYY`):
